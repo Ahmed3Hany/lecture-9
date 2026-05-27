@@ -1,27 +1,4 @@
 
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>index page</title>
-</head>
-
-<body>
-    <h2>Welcome 33</h2>
-
-
-    <h1>
-        <?php
-        
-            
-
-        ?>
-    </h1>
-
-
-</body>
-
-</html>
+text
+html
+css
